@@ -4,6 +4,8 @@
 
 <a href="https://github.com/kyzzz22"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE7FF&center=true&vCenter=true&width=640&lines=Emotion+%C3%97+Physiology+%C3%97+HCI;VAD+%C2%B7+HR%2FSCL+%C2%B7+EEG+hyperscanning;Building+local-first+research+tools;Master%27s+student+%40+Shibaura+Institute+of+Technology" alt="typing"/></a>
 
+<a href="https://kyzzz22.github.io"><img src="https://img.shields.io/badge/%E2%9C%A8%20Interactive%20site-kyzzz22.github.io-7EE7FF?style=for-the-badge&labelColor=0f2027"/></a>
+
 ![Profile views](https://komarev.com/ghpvc/?username=kyzzz22&style=for-the-badge&color=2c5364&label=VISITORS)
 ![Followers](https://img.shields.io/github/followers/kyzzz22?style=for-the-badge&color=203a43&logo=github)
 ![Repos](https://img.shields.io/github/stars/kyzzz22?style=for-the-badge&color=0f2027&logo=starship&label=stars)
