@@ -15,7 +15,6 @@
 - 🎓 硕士一年级 @ 芝浦工業大学 (Shibaura Institute of Technology)
 - 🔬 研究方向：情绪的语义评价、主观体验与生理信号（VAD / HR·SCL 恢复轨迹 / EEG hyperscanning）
 - 🛠️ 做实验数据平台与研究工具：从实验设计 → 采集 → 存储 → 分析 → 可视化
-- 🎨 出身版画，现在把它和计算机视觉 / HCI 搅在一起
 
 ## 🚀 Featured projects
 
