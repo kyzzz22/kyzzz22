@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=ky%20·%20kyzzz22&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=amor%20fati&descAlignY=58&descSize=20" width="100%"/>
 
-<a href="https://github.com/kyzzz22"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE7FF&center=true&vCenter=true&width=640&lines=Emotion+%C3%97+Physiology+%C3%97+HCI;VAD+%C2%B7+HR%2FSCL+%C2%B7+EEG+hyperscanning;Building+local-first+research+tools;Master%27s+student+%40+Shibaura+Institute+of+Technology" alt="typing"/></a>
+<a href="https://github.com/kyzzz22"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7EE7FF&center=true&vCenter=true&width=640&lines=Emotion+%C3%97+Physiology+%C3%97+HCI;VAD+%C2%B7+HR%2FSCL+%C2%B7+EEG+hyperscanning;Building+local-first+research+tools" alt="typing"/></a>
 
 <a href="https://kyzzz22.github.io"><img src="https://img.shields.io/badge/%E2%9C%A8%20Interactive%20site-kyzzz22.github.io-7EE7FF?style=for-the-badge&labelColor=0f2027"/></a>
 
@@ -14,7 +14,6 @@
 
 ## 🧪 About
 
-- 🎓 硕士一年级 @ 芝浦工業大学 (Shibaura Institute of Technology)
 - 🔬 研究方向：情绪的语义评价、主观体验与生理信号（VAD / HR·SCL 恢复轨迹 / EEG hyperscanning）
 - 🛠️ 做实验数据平台与研究工具：从实验设计 → 采集 → 存储 → 分析 → 可视化
 
